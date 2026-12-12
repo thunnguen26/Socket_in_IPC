@@ -190,6 +190,4 @@ tests/
   gián đoạn.
 - Chat TCP không cung cấp xác thực người dùng hoặc mã hóa.
 
-Chi tiết thiết kế nằm trong [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md);
-nhật ký triển khai và kiểm thử nằm trong
-[docs/IMPLEMENTATION_LOG.md](docs/IMPLEMENTATION_LOG.md).
+
